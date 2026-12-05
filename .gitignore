@@ -1,0 +1,34 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Mac
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local datasets
+data/raw/
+data/processed/
+data/*.db
+
+# Generated model files
+models/*.joblib
+
+# Generated reports
+reports/
+# Include the two models required to run the app
+!models/fraud_xgboost.joblib
+!models/credit_xgboost.joblib
