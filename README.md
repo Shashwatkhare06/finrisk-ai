@@ -187,10 +187,11 @@ data/
 FinRisk-AI/
 │
 ├── app/
-│   ├── Home.py
+│   ├── home.py
 │   └── pages/
 │       ├── 1_Fraud_Monitoring.py
 │       ├── 2_Credit_Risk_Prediction.py
+|       ├── 2_Fraud_operations_dashboard.py
 │       ├── 3_Transaction_Investigation.py
 │       └── 4_ROI_Simulator.py
 │
