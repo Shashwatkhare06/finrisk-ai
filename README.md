@@ -1,3 +1,21 @@
+## 🎬 Project Demo
+
+**Watch the working demonstration of FinRisk AI:**
+
+[▶ Watch FinRisk AI – Application Demo]https://github.com/Shashwatkhare06/finrisk-ai/releases/download/v1.0-demo/FinRisk.working.Demo.mov
+
+The demo covers:
+- Fraud detection and monitoring
+- Credit default risk prediction
+- Transaction-level investigation with SHAP explainability
+- Rule-based risk classification
+- Financial risk ROI simulation
+
+### FinRisk AI – Financial Risk Intelligence Platform
+
+*Machine Learning | Fraud Analytics | Credit Risk | Explainable AI | SQL | Business Intelligence*
+
+
 # FinRisk AI – Financial Risk Intelligence Platform
 
 An end-to-end financial risk analytics application combining machine learning, explainable AI, SQL-based data management and interactive dashboards to support fraud detection and credit default risk assessment.
@@ -287,19 +305,3 @@ pytest test/test_decision_engine.py -v
 
 ---
 
-## 🎬 Project Demo
-
-Watch the working demonstration of the FinRisk AI platform:
-
-[**▶ Watch FinRisk AI Demo**]sha256:1b6f95865999f43270fad1b6a5abef5ee6b4b157332acc1705f74690cbda760c
-
-The demo covers:
-- Fraud detection and monitoring
-- Credit default risk prediction
-- Transaction-level investigation with SHAP explainability
-- Rule-based risk classification
-- Financial risk ROI simulation
-
-**FinRisk AI – Financial Risk Intelligence Platform**
-
-*Machine Learning | Fraud Analytics | Credit Risk | Explainable AI | SQL | Business Intelligence*
