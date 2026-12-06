@@ -11,10 +11,6 @@ The demo covers:
 - Rule-based risk classification
 - Financial risk ROI simulation
 
-### FinRisk AI – Financial Risk Intelligence Platform
-
-*Machine Learning | Fraud Analytics | Credit Risk | Explainable AI | SQL | Business Intelligence*
-
 
 # FinRisk AI – Financial Risk Intelligence Platform
 
@@ -305,3 +301,6 @@ pytest test/test_decision_engine.py -v
 
 ---
 
+### FinRisk AI – Financial Risk Intelligence Platform
+
+*Machine Learning | Fraud Analytics | Credit Risk | Explainable AI | SQL | Business Intelligence*
