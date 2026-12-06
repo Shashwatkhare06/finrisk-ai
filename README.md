@@ -2,7 +2,7 @@
 
 **Watch the working demonstration of FinRisk AI:**
 
-[▶ Watch FinRisk AI – Application Demo]https://github.com/Shashwatkhare06/finrisk-ai/releases/download/v1.0-demo/FinRisk.working.Demo.mov
+-https://github.com/Shashwatkhare06/finrisk-ai/releases/download/v1.0-demo/FinRisk.working.Demo.mov
 
 The demo covers:
 - Fraud detection and monitoring
