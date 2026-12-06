@@ -287,6 +287,19 @@ pytest test/test_decision_engine.py -v
 
 ---
 
+## 🎬 Project Demo
+
+Watch the working demonstration of the FinRisk AI platform:
+
+[**▶ Watch FinRisk AI Demo**]sha256:1b6f95865999f43270fad1b6a5abef5ee6b4b157332acc1705f74690cbda760c
+
+The demo covers:
+- Fraud detection and monitoring
+- Credit default risk prediction
+- Transaction-level investigation with SHAP explainability
+- Rule-based risk classification
+- Financial risk ROI simulation
+
 **FinRisk AI – Financial Risk Intelligence Platform**
 
 *Machine Learning | Fraud Analytics | Credit Risk | Explainable AI | SQL | Business Intelligence*
