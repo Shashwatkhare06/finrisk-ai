@@ -55,13 +55,12 @@ st.markdown("""
 - [x] Python environment setup
 - [x] Dependencies installation
 - [x] Application foundation
-- [ ] Dataset ingestion
-- [ ] SQL data processing
-- [ ] Fraud detection model
-- [ ] Credit risk model
-- [ ] Explainable AI using SHAP
-- [ ] Business ROI simulator
-- [ ] Power BI dashboard
+- [x] Dataset ingestion
+- [x] SQL data processing
+- [x] Fraud detection model
+- [x] Credit risk model
+- [x] Explainable AI using SHAP
+- [x] Business ROI simulator
 """)
 
 st.caption(
