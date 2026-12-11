@@ -62,8 +62,3 @@ st.markdown("""
 - [x] Explainable AI using SHAP
 - [x] Business ROI simulator
 """)
-
-st.caption(
-    "Educational demonstration only. "
-    "Not intended for real financial decisions."
-)

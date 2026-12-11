@@ -168,5 +168,5 @@ st.caption(
     "average transaction amount. Results are hypothetical estimates, "
     "not actual business savings. The calculation assumes detected "
     "fraud has the stated recovery rate and excludes other operating "
-    "costs, model development costs and indirect benefits."
+    "costs, model development costs and indirect benefits. "
 )
